@@ -1,0 +1,10 @@
+{
+  "name": "design-audit",
+  "description": "Score and audit UI screenshots, URLs or screen recordings on a 10-point usability + design-quality rubric, with numbered pins and principle-backed findings.",
+  "version": "1.0.0",
+  "author": { "name": "0x2b375" },
+  "skills": ["./skills/"],
+  "homepage": "https://github.com/0x2b375/design-audit-skill",
+  "repository": "https://github.com/0x2b375/design-audit-skill",
+  "license": "MIT"
+}
