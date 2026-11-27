@@ -21,7 +21,7 @@ Give Claude a screenshot, URL or screen recording and get a scored UI/UX audit b
 
 ### Claude app (claude.ai, desktop, mobile)
 
-1. Download **`design-audit.zip`** from the [latest release](https://github.com/0x2b375/design-audit-skill/releases/latest).
+1. Download **[`design-audit.zip`](https://github.com/0x2b375/design-audit-skill/raw/main/design-audit.zip)**.
 2. In Claude, go to **Customize → Skills** and upload the zip.
 3. Make sure **code execution** is turned on in your settings (the skill runs Python to measure and annotate).
 
